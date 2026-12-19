@@ -4,10 +4,16 @@
   Competitive Programming &nbsp;•&nbsp; C++ &nbsp;•&nbsp; Open Source
 </p>
 
+<hr>
+
 <p align="center">
-  I'm a Computer Science student at DSCE, Bengaluru, interested in competitive programming and open-source development.<br>
+  I'm interested in competitive programming and open-source development.<br>
   I enjoy solving algorithmic problems in C++ and exploring software systems.<br>
-  My focus is on modern C++, algorithms and systems programming.
+  I'm exploring modern C++ and systems programming.
+</p>
+
+<p align="center">
+  🎯 Focus: <b>C++ • Competitive Programming</b>
 </p>
 
 <p align="center">
@@ -19,15 +25,21 @@
   <a href="https://leetcode.com/u/ayushG_15/"><img src="https://img.shields.io/badge/LeetCode-444444?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
 </p>
 
+<hr>
+
 <p align="center">
   <img src="banner.webp" alt="Nebula" width="850">
 </p>
+
+<hr>
 
 <h3 align="center">TECH STACK</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp" alt="C and C++">
 </p>
+
+<hr>
 
 <h3 align="center">HACKTOBERFEST 2026</h3>
 
