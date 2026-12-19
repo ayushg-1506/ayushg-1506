@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.webp" alt="Nebula" width="850">
+  <img src="banner.webp" alt="Nebula" width="850">
 </p>
 
 <h3 align="center">TECH STACK</h3>
