@@ -27,11 +27,11 @@
 
 <hr>
 
-<p align="center">
+<!-- <p align="center">
   <img src="banner.webp" alt="Nebula" width="850">
-</p>
+</p> -->
 
-<hr>
+<!-- <hr> -->
 
 <h3 align="center">TECH STACK</h3>
 
